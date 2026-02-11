@@ -1,0 +1,24 @@
+{
+  "workflow_name": "LinkedIn Post Generator",
+  "agents": [
+    {
+      "agent_id": "698bf6f67555c8747a892fda",
+      "agent_name": "LinkedIn Post Generator Agent",
+      "agent_type": "single",
+      "description": "Generates engaging LinkedIn post content based on user topic, tone, and audience preferences, then creates a matching visual image to accompany the post",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "has_image_output": true,
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview",
+        "credential_id": "lyzr_google"
+      },
+      "response_schema_file": "response_schemas/linkedin_post_generator_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "created_at": "2026-02-11T00:00:00Z"
+}

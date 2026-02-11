@@ -1,0 +1,15 @@
+{
+  "agent_name": "LinkedIn Post Generator Agent",
+  "agent_id": "698bf6f67555c8747a892fda",
+  "test_message": "Create a LinkedIn post about remote work productivity tips. Tone: Educational. Audience: Tech Professionals.",
+  "expected_purpose": "image_generation",
+  "timestamp": "2026-02-11T03:37:16.778149",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Invalid control character at: line 2 column 116 (char 117)"
+  ],
+  "actual_response": {
+    "raw_text": "{\n  \"post_text\": \"Maximizing productivity while working remotely is all about optimizing your environment and habits.\n\nHere are key tips for tech professionals:\n- Set clear work hours and boundaries to separate work from home life.\n- Invest in an ergonomic workspace to prevent fatigue.\n- Use productivity tools to track progress and collaborate efficiently.\n- Schedule breaks to recharge and avoid burnout.\n- Communicate proactively with your team.\n\nWhich tip has made the biggest difference in your remote work routine? Share below.\n\",\n  \"character_count\": 486,\n  \"tone_used\": \"Educational\",\n  \"audience\": \"Tech Professionals\",\n  \"hashtags\": [\"RemoteWork\", \"Productivity\", \"TechLife\", \"WorkFromHome\"],\n  \"image_description\": \"A modern home office setup with dual monitors, a comfortable ergonomic chair, natural lighting from a window, a notepad with a pen, a coffee mug, and digital devices visible, suggesting productivity in a remote work environment for tech professionals.\"\n}"
+  },
+  "raw_response": "{\n  \"post_text\": \"Maximizing productivity while working remotely is all about optimizing your environment and habits.\n\nHere are key tips for tech professionals:\n- Set clear work hours and boundaries to separate work from home life.\n- Invest in an ergonomic workspace to prevent fatigue.\n- Use productivity tools to track progress and collaborate efficiently.\n- Schedule breaks to recharge and avoid burnout.\n- Communicate proactively with your team.\n\nWhich tip has made the biggest difference in your remote work routine? Share below.\n\",\n  \"character_count\": 486,\n  \"tone_used\": \"Educational\",\n  \"audience\": \"Tech Professionals\",\n  \"hashtags\": [\"RemoteWork\", \"Productivity\", \"TechLife\", \"WorkFromHome\"],\n  \"image_description\": \"A modern home office setup with dual monitors, a comfortable ergonomic chair, natural lighting from a window, a notepad with a pen, a coffee mug, and digital devices visible, suggesting productivity in a remote work environment for tech professionals.\"\n}"
+}
